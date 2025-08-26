@@ -1,4 +1,4 @@
-export const BASEURL = "http://15.206.146.153:8080/calculator/";
+export const BASEURL = "http://3.111.196.110:8080/calculator/";
 export function callApi(reqmethod, url, data, responseHandler)
 {
     let options = "";
